@@ -1,4 +1,4 @@
-### Hi, I'm Jennifer
+### Hi there 👋, I'm Jennifer
 
 I'm a junior at Johns Hopkins studying Computer Science and Applied Mathematics & Statistics
 
